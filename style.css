@@ -1,0 +1,81 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.description {
+    margin: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: rgb(211, 82, 73);
+    text-align: center;
+}
+
+.inventory ul {
+    display: inline-block;
+    text-align: left;
+}
+
+.stats {
+    padding: 5px;
+    margin: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.main_buttons,
+.second_buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+button {
+    padding: 10px;
+    margin: 10px;
+    background-color: rgb(224, 198, 198);
+    cursor: pointer;
+    text-decoration: solid;
+    font-weight: bold;
+}
+
+.warrior {
+    background-color: rgb(211, 82, 73);
+}
+
+.wizard {
+    background-color: rgb(112, 253, 253);
+}
+
+.bandit {
+    background-color: rgb(117, 209, 172);
+}
+
+.obscure {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.chose_character {
+    padding: 10px;
+    background-color: aliceblue;
+    color: black;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.hidden {
+    display: none;
+}

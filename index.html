@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM проект</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="description">
+        <h2>Громила</h2>
+
+        <div class="main_buttons">
+            <button class="char_button" id="char_button">Характеристика</button>
+            <button class="invent_button" id="invent_button">Инвентарь</button>
+        </div>
+
+        <div class="stats hidden">
+            <p id="sila">Сила: 15</p>
+            <p id="lovkost">Ловкость: 8</p>
+            <p id="intell">Интеллект: 3</p>
+            <p>Опыт: <span id="exp_amount">0</span></p>
+        </div>
+
+        <div class="inventory hidden">
+            <ul>
+                <li>Меч</li>
+                <li>Щит</li>
+                <li>Зелье</li>
+            </ul>
+        </div>
+
+        <div class="second_buttons">
+            <button class="take_a_task" id="take_a_task">Выполнить задание</button>
+            <button class="quest_notice" id="quest_notice">Оповещение квеста</button>
+        </div>
+
+        <select class="chose_character">
+            <option value="warrior">Воин</option>
+            <option value="wizard">Маг</option>
+            <option value="bandit">Разбойник</option>
+        </select>
+    </div>
+
+    <div class="obscure hidden">
+        <div class="popup">
+            <p>Новый квест: найди сокровище!</p>
+            <button id="close_tab">ОК</button>
+        </div>
+    </div>
+</body>
+</html>
